@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Student Attendance Management System</h1>
+
+<div class="container">
+
+    <h2>Add Student</h2>
+
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="text" id="usn" placeholder="Student USN">
+
+    <button onclick="addStudent()">Add Student</button>
+
+    <h2>Attendance Details</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>USN</th>
+            <th>Present</th>
+            <th>Absent</th>
+            <th>Percentage</th>
+        </tr>
+
+        <tbody id="studentList"></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
