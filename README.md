@@ -24,3 +24,4 @@ A simple web application to manage student attendance.
 
 ## How to Run
 Open index.html in Google Chrome.
+project documentation updated by sonu
